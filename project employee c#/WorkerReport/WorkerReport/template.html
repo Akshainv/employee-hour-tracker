@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Workers Report</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        table { border-collapse: collapse; width: 50%; margin: 20px auto; font-family: Arial; }
+        th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+        th { background-color: #f2f2f2; }
+        .low-hours { background-color: #ffcccc; }
+        #chartContainer { width: 60%; margin: 40px auto; }
+    </style>
+</head>
+<body>
+    <h2 style="text-align:center;">Employee Work Hours</h2>
+    <table>
+        <tr><th>Name</th><th>Total Hours Worked</th></tr>
+        {{TABLE_ROWS}}
+    </table>
+
+    <div id="chartContainer">
+        <canvas id="hoursChart"></canvas>
+    </div>
+
+    <script>
+        const labels = {{CHART_LABELS}};
+        const data = {
+            labels: labels,
+            datasets: [{
+                label: 'Hours Worked',
+                data: {{CHART_DATA}},
+                backgroundColor: [
+                    '#ff6384', '#36a2eb', '#ffce56',
+                    '#4bc0c0', '#9966ff', '#ff9f40',
+                    '#e7e9ed', '#8bc34a', '#f44336'
+                ]
+            }]
+        };
+
+        const config = {
+            type: 'pie',
+            data: data,
+            options: {
+                responsive: true,
+                plugins: {
+                    legend: { position: 'bottom' }
+                }
+            }
+        };
+
+        new Chart(
+            document.getElementById('hoursChart'),
+            config
+        );
+    </script>
+</body>
+</html>

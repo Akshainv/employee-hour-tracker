@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Workers Report</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        table { border-collapse: collapse; width: 50%; margin: 20px auto; font-family: Arial; }
+        th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+        th { background-color: #f2f2f2; }
+        .low-hours { background-color: #ffcccc; }
+        #chartContainer { width: 60%; margin: 40px auto; }
+    </style>
+</head>
+<body>
+    <h2 style="text-align:center;">Employee Work Hours</h2>
+    <table>
+        <tr><th>Name</th><th>Total Hours Worked</th></tr>
+        <tr><td>Patrick Huthinson</td><td>217.47</td></tr>
+<tr><td>Stewart Malachi</td><td>206.63</td></tr>
+<tr><td>John Black</td><td>202.62</td></tr>
+<tr><td>Abhay Singh</td><td>197.42</td></tr>
+<tr><td>Mary Poppins</td><td>173.6</td></tr>
+<tr><td>Tim Perkinson</td><td>170.82</td></tr>
+<tr><td>Kavvay Verma</td><td>163.48</td></tr>
+<tr><td>Rita Alley</td><td>113.6</td></tr>
+<tr class='low-hours'><td>Raju Sunuwar</td><td>98.88</td></tr>
+<tr class='low-hours'><td>Tamoy Smith</td><td>90.9</td></tr>
+<tr class='low-hours'><td></td><td>30.42</td></tr>
+
+    </table>
+
+    <div id="chartContainer">
+        <canvas id="hoursChart"></canvas>
+    </div>
+
+    <script>
+        const labels = ["Patrick Huthinson","Stewart Malachi","John Black","Abhay Singh","Mary Poppins","Tim Perkinson","Kavvay Verma","Rita Alley","Raju Sunuwar","Tamoy Smith",null];
+        const data = {
+            labels: labels,
+            datasets: [{
+                label: 'Hours Worked',
+                data: [217.47,206.63,202.62,197.42,173.6,170.82,163.48,113.6,98.88,90.9,30.42],
+                backgroundColor: [
+                    '#ff6384', '#36a2eb', '#ffce56',
+                    '#4bc0c0', '#9966ff', '#ff9f40',
+                    '#e7e9ed', '#8bc34a', '#f44336'
+                ]
+            }]
+        };
+
+        const config = {
+            type: 'pie',
+            data: data,
+            options: {
+                responsive: true,
+                plugins: {
+                    legend: { position: 'bottom' }
+                }
+            }
+        };
+
+        new Chart(
+            document.getElementById('hoursChart'),
+            config
+        );
+    </script>
+</body>
+</html>

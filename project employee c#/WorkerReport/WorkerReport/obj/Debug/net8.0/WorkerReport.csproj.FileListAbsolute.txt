@@ -1,0 +1,28 @@
+C:\Users\jumpo\Desktop\WorkerReport\WorkerReport\bin\Debug\net8.0\WorkerReport.exe
+C:\Users\jumpo\Desktop\WorkerReport\WorkerReport\bin\Debug\net8.0\WorkerReport.deps.json
+C:\Users\jumpo\Desktop\WorkerReport\WorkerReport\bin\Debug\net8.0\WorkerReport.runtimeconfig.json
+C:\Users\jumpo\Desktop\WorkerReport\WorkerReport\bin\Debug\net8.0\WorkerReport.dll
+C:\Users\jumpo\Desktop\WorkerReport\WorkerReport\bin\Debug\net8.0\WorkerReport.pdb
+C:\Users\jumpo\Desktop\WorkerReport\WorkerReport\obj\Debug\net8.0\WorkerReport.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jumpo\Desktop\WorkerReport\WorkerReport\obj\Debug\net8.0\WorkerReport.AssemblyInfoInputs.cache
+C:\Users\jumpo\Desktop\WorkerReport\WorkerReport\obj\Debug\net8.0\WorkerReport.AssemblyInfo.cs
+C:\Users\jumpo\Desktop\WorkerReport\WorkerReport\obj\Debug\net8.0\WorkerReport.csproj.CoreCompileInputs.cache
+C:\Users\jumpo\Desktop\WorkerReport\WorkerReport\obj\Debug\net8.0\WorkerReport.dll
+C:\Users\jumpo\Desktop\WorkerReport\WorkerReport\obj\Debug\net8.0\refint\WorkerReport.dll
+C:\Users\jumpo\Desktop\WorkerReport\WorkerReport\obj\Debug\net8.0\WorkerReport.pdb
+C:\Users\jumpo\Desktop\WorkerReport\WorkerReport\obj\Debug\net8.0\WorkerReport.genruntimeconfig.cache
+C:\Users\jumpo\Desktop\WorkerReport\WorkerReport\obj\Debug\net8.0\ref\WorkerReport.dll
+C:\Users\HP\Desktop\project employee c#\WorkerReport\WorkerReport\bin\Debug\net8.0\WorkerReport.exe
+C:\Users\HP\Desktop\project employee c#\WorkerReport\WorkerReport\bin\Debug\net8.0\WorkerReport.deps.json
+C:\Users\HP\Desktop\project employee c#\WorkerReport\WorkerReport\bin\Debug\net8.0\WorkerReport.runtimeconfig.json
+C:\Users\HP\Desktop\project employee c#\WorkerReport\WorkerReport\bin\Debug\net8.0\WorkerReport.dll
+C:\Users\HP\Desktop\project employee c#\WorkerReport\WorkerReport\bin\Debug\net8.0\WorkerReport.pdb
+C:\Users\HP\Desktop\project employee c#\WorkerReport\WorkerReport\obj\Debug\net8.0\WorkerReport.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\project employee c#\WorkerReport\WorkerReport\obj\Debug\net8.0\WorkerReport.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\project employee c#\WorkerReport\WorkerReport\obj\Debug\net8.0\WorkerReport.AssemblyInfo.cs
+C:\Users\HP\Desktop\project employee c#\WorkerReport\WorkerReport\obj\Debug\net8.0\WorkerReport.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\project employee c#\WorkerReport\WorkerReport\obj\Debug\net8.0\WorkerReport.dll
+C:\Users\HP\Desktop\project employee c#\WorkerReport\WorkerReport\obj\Debug\net8.0\refint\WorkerReport.dll
+C:\Users\HP\Desktop\project employee c#\WorkerReport\WorkerReport\obj\Debug\net8.0\WorkerReport.pdb
+C:\Users\HP\Desktop\project employee c#\WorkerReport\WorkerReport\obj\Debug\net8.0\WorkerReport.genruntimeconfig.cache
+C:\Users\HP\Desktop\project employee c#\WorkerReport\WorkerReport\obj\Debug\net8.0\ref\WorkerReport.dll
